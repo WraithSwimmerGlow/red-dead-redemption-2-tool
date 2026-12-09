@@ -1,0 +1,7 @@
+# 8pxb-4da6c7
+*.gem
+vendor/
+bin/
+.DS_Store
+.venv/
+# kdpb-5bd8
