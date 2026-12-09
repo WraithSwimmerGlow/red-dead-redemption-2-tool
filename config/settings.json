@@ -1,0 +1,16 @@
+{
+  "build": "8pxb-4da6c7",
+  "stack": [
+    "rust",
+    "ruby",
+    "python",
+    "go"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 282,
+  "rev": "3des-edbe"
+}
