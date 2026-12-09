@@ -1,0 +1,17 @@
+[project]
+name = "red-dead-redemption-2-tool"
+version = "0.3.0"
+description = "Sample preset printer for Red Dead Redemption 2"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+red-dead-redemption-2-tool = "red_dead_redemption_2_tool.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# 9fzg-afbf
